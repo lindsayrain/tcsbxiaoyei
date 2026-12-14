@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>週五宵夜團申請表</title>
+<meta name="description" content="台北市民管樂團週五宵夜團申請表">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#12306b,#0a1a3d);--card:light-dark(#fffdf8,#1d1412);--ink:light-dark(#1a1210,#f6ece8);--soft:light-dark(#6b5a55,#bba7a0);--line:light-dark(#ead9d3,#3a2a26);--acc:#ffd23f;--red:light-dark(#d7261e,#ff5a4f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.15;margin:0}
+button,input,select{font:inherit}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{color:#fff;padding:40px 16px 28px;text-align:center;position:relative}
+header .org{display:inline-block;background:var(--acc);color:#1a1210;font-weight:900;padding:4px 14px;border-radius:99px;font-size:15px}
+header h1{font-size:clamp(34px,7vw,56px);font-weight:900;margin:14px 0 8px;letter-spacing:.02em}
+header p{margin:0 auto;max-width:34em;opacity:.92}
+.notes{font-size:40px;line-height:1;margin-bottom:6px}
+</style>
+<header>
+  <div class="notes" aria-hidden="true">♪ 🍢 ♫</div>
+  <span class="org">台北市民管樂團</span>
+  <h1>週五宵夜團申請表</h1>
+  <p>團練結束後的第二樂章。本表一經送出，即視為同意「吃完才回家」條款。</p>
+</header>
+
+<style>
+main{max-width:760px;margin:0 auto;padding:0 16px 40px}
+form{background:var(--card);border-radius:18px;padding:clamp(18px,4vw,36px);box-shadow:0 12px 40px #0004}
+fieldset{border:0;margin:0 0 30px;padding:0}
+legend{font-weight:900;font-size:22px;margin-bottom:6px;display:flex;gap:10px;align-items:center}
+legend b{background:var(--red);color:#fff;font-size:14px;border-radius:6px;padding:2px 8px}
+.hint{color:var(--soft);font-size:14px;margin:0 0 14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px}
+label.f{display:block;font-weight:700;font-size:15px}
+label.f input,label.f select{display:block;width:100%;margin-top:6px;font-size:16px;min-height:46px;padding:8px 12px;border:2px solid var(--line);border-radius:10px;background:transparent;color:var(--ink)}
+label.f select option{color:#1a1210}
+.chk{display:flex;gap:12px;align-items:flex-start;padding:11px 12px;border:2px solid var(--line);border-radius:12px;margin-bottom:8px;cursor:pointer;transition:border-color .15s,background .15s}
+.chk:hover{border-color:var(--red)}
+.chk input{width:22px;height:22px;flex:none;margin-top:2px;accent-color:var(--red)}
+.chk small{display:block;color:var(--soft);font-size:13px}
+.chk:has(input:checked){border-color:var(--red);background:light-dark(#fff1ef,#2c1815)}
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.pills label{cursor:pointer}
+.pills input{position:absolute;opacity:0}
+.pills span{display:inline-block;min-height:44px;padding:9px 16px;border:2px solid var(--line);border-radius:99px;font-weight:700}
+.pills input:checked+span{background:var(--red);border-color:var(--red);color:#fff}
+.pills input:focus-visible+span{outline:3px solid var(--acc)}
+.range{margin:6px 0 18px}
+.range input{width:100%;accent-color:var(--red);height:32px}
+.range output{display:block;font-weight:700;color:var(--red)}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+.btn{min-height:50px;padding:10px 26px;border-radius:12px;border:0;font-weight:900;font-size:18px;cursor:pointer;background:var(--red);color:#fff}
+.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--line);font-weight:700;font-size:16px}
+.err{color:var(--red);font-weight:700;min-height:1.6em;margin:10px 0 0}
+</style>
+<main>
+<form id="f" novalidate>
+
+  <fieldset>
+    <legend><b>第一部</b>基本資料</legend>
+    <div class="grid">
+      <label class="f">大名<input id="name" autocomplete="off" placeholder="例如：吃不胖小王"></label>
+      <label class="f">聲部
+        <select id="part">
+          <option value="">請選擇</option>
+          <option>長笛</option><option>短笛</option><option>雙簧管</option><option>低音管</option>
+          <option>單簧管</option><option>薩克斯風</option><option>小號</option><option>法國號</option>
+          <option>長號</option><option>上低音號</option><option>低音號</option><option>打擊</option>
+          <option>指揮（請另附切結書）</option><option>家屬（純吃）</option>
+        </select>
+      </label>
+    </div>
+  </fieldset>
+
+  <fieldset>
+    <legend><b>第二部</b>入團同意條款</legend>
+    <p class="hint">請逐條詳閱。</p>
+    <div id="terms"></div>
+  </fieldset>
+
+  <fieldset>
+    <legend><b>第三部</b>宵夜志願序</legend>
+    <p class="hint">可複選。實際吃什麼以小號首席跟子勝團長為準。</p>
+    <div class="pills" id="food"></div>
+  </fieldset>
+
+  <fieldset>
+    <legend><b>第四部</b>耐受度測驗</legend>
+    <div class="range">
+      <label class="f" for="gossip">八卦接受程度</label>
+      <input type="range" id="gossip" min="1" max="10" value="7">
+      <output id="gossipOut"></output>
+    </div>
+    <div class="range">
+      <label class="f" for="leave">預計離席時間</label>
+      <input type="range" id="leave" min="0" max="8" value="4">
+      <output id="leaveOut"></output>
+    </div>
+  </fieldset>
+
+  <div class="actions">
+    <button class="btn" type="submit">送出申請</button>
+    <button class="btn ghost" type="button" id="reset">重填（反悔）</button>
+  </div>
+  <p class="err" id="err" role="alert"></p>
+</form>
+</main>
+
+<style>
+#result{max-width:760px;margin:0 auto;padding:0 16px 40px}
+#result[hidden]{display:none}
+.card{background:var(--card);border-radius:18px;padding:clamp(18px,4vw,36px);position:relative;overflow:hidden;box-shadow:0 12px 40px #0004}
+.card h2{font-size:clamp(26px,5vw,36px);font-weight:900}
+#result{--st:var(--red)}
+#rTitle{color:var(--st)}
+.stamp{position:absolute;top:22px;right:18px;border:5px solid var(--st);color:var(--st);font-weight:900;font-size:clamp(20px,4vw,30px);padding:6px 14px;border-radius:12px;transform:rotate(-12deg);animation:stamp .45s cubic-bezier(.2,1.6,.4,1) both;background:var(--card)}
+@keyframes stamp{from{transform:rotate(-12deg) scale(2.6);opacity:0}}
+.idcard{margin:22px 0;border-radius:14px;background:var(--st);color:#fff;padding:18px 20px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 18px}
+.idcard dt{opacity:.8;font-size:14px}
+.idcard dd{margin:0;font-weight:700}
+.verdict{list-style:none;padding:0;margin:0 0 20px}
+.verdict li{padding:10px 0;border-bottom:1px dashed var(--line)}
+.copied{color:var(--soft);font-size:14px;margin-inline-start:8px}
+</style>
+<section id="result" hidden aria-live="polite">
+  <div class="card">
+    <div class="stamp" id="stamp">准</div>
+    <h2 id="rTitle">審核結果</h2>
+    <dl class="idcard" id="idcard"></dl>
+    <h3 style="margin-bottom:6px">審查委員意見</h3>
+    <ul class="verdict" id="verdict"></ul>
+    <div class="actions">
+      <button class="btn" type="button" id="copy">複製結果貼到 LINE 群</button>
+      <button class="btn ghost" type="button" id="back">回去改</button>
+      <span class="copied" id="copied"></span>
+    </div>
+  </div>
+</section>
+
+<style>
+footer{color:#fff;text-align:center;font-size:13px;padding:0 16px 40px;opacity:.85;max-width:640px;margin:0 auto}
+</style>
+<footer>
+  本申請表由宵夜團自治委員會制定，最終解釋權歸「生活有姜漿，人生不母湯」所有。<br>
+  本團不負責團員隔天練習時的胃食道逆流。
+</footer>
+
+<script>
+{
+const terms = [
+  ["可以接受團練完一起去吃宵夜", "本團存在的唯一理由"],
+  ["可以接受宵夜團聊其他團的八卦到 12 點", "12 點只是參考，不是門禁"],
+  ["可以接受子勝去點滷味", "點什麼、點多少、要不要辣，一律尊重子勝"],
+  ["可以接受銅管聲部講話音量自帶 ffff", "指揮已經習慣了，請你也習慣"],
+];
+const foods = ["鹽酥雞","滷味","熱炒","清粥小菜","永和豆漿","涼麵","麥當勞","火鍋","牛肉麵","都可以"];
+const gossipTxt = {1:"佛系聽眾，聽到也會忘記",3:"偶爾點頭說「真的假的」",5:"會主動問「然後呢？」",7:"已經知道隔壁團的 OOO 跟 XXX 那個那個",9:"八卦的源頭可能就是你",10:"建議直接擔任本團發言人"};
+const leaveTxt = ["22:00 疑似臥底，請說明來意","22:30 只吃不聊型","23:00 標準社畜型","23:30 「我真的要走了」型（說了三次）","00:00 本團中堅分子","00:30 八卦還沒講完型","01:00 老闆開始收椅子","01:30 老闆已經坐下來一起聊","02:00 你其實就是老闆吧"];
+
+const $ = id => document.getElementById(id);
+$("terms").innerHTML = terms.map((t,i)=>`<label class="chk"><input type="checkbox" name="t" value="${i}"><span>${t[0]}<small>${t[1]}</small></span></label>`).join("");
+$("food").innerHTML = foods.map((f,i)=>`<label><input type="checkbox" name="food" value="${i}"><span>${f}</span></label>`).join("");
+
+const showG = () => { const v=+$("gossip").value; const k=Object.keys(gossipTxt).map(Number).filter(n=>n<=v).pop(); $("gossipOut").textContent = v+" 分："+gossipTxt[k]; };
+const showL = () => { $("leaveOut").textContent = leaveTxt[+$("leave").value]; };
+$("gossip").addEventListener("input", showG); $("leave").addEventListener("input", showL);
+showG(); showL();
+
+const esc = s => s.replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let summary = "";
+
+$("f").addEventListener("submit", e => {
+  e.preventDefault();
+  const name = $("name").value.trim(), part = $("part").value;
+  if (!name) { $("err").textContent = "請填大名，不然分帳時找不到你。"; $("name").focus(); return; }
+  if (!part) { $("err").textContent = "請選聲部，我們要知道你坐哪一桌。"; $("part").focus(); return; }
+  $("err").textContent = "";
+  const checked = [...document.querySelectorAll('input[name=t]:checked')].map(x=>+x.value);
+  const fd = [...document.querySelectorAll('input[name=food]:checked')].map(x=>foods[+x.value]);
+  const g = +$("gossip").value, l = +$("leave").value;
+  const notes = [];
+  let stamp = "准", title = "恭喜錄取！";
+
+  if (!checked.includes(0)) { stamp = "退件"; title = "申請駁回"; notes.push("你連「團練完一起去吃宵夜」都不同意，請問你來申請宵夜團是？"); }
+  if (!checked.includes(2)) notes.push("未同意子勝點滷味條款。溫馨提醒：不管你同不同意，子勝都會點。");
+  if (checked.length === terms.length) notes.push("全部條款都勾了，審查委員懷疑你根本沒看，但我們很欣賞這種精神。");
+  else if (checked.length < 3 && stamp === "准") { stamp = "候補"; title = "列入候補名單"; notes.push(`只同意了 ${checked.length} 條，態度有待加強，先坐在角落觀察一週。`); }
+  if (g <= 2) notes.push("八卦接受度這麼低，審查委員會懷疑你就是八卦的主角本人。");
+  if (g >= 9) notes.push("八卦接受度爆表，本會正式聘請你為「團內情報組組長」。");
+  if (l === 0) notes.push("22:00 就走？審查委員會懷疑你是隔壁樂團派來的臥底。");
+  if (l >= 7) notes.push("離席時間過晚，請記得叫車，別讓老闆送你回家。");
+  if (part.startsWith("指揮")) notes.push("指揮申請入團需遵守「宵夜桌上不准說『再來一次』」條款。");
+  if (part === "打擊") notes.push("打擊聲部入團後，請勿把老闆的鍋子當定音鼓。");
+  if (!fd.length) notes.push("宵夜志願一個都沒選，那就跟著子勝吃滷味。");
+  else if (fd.length >= 6) notes.push("志願勾了 " + fd.length + " 個，這不是宵夜，這是續攤行程表。");
+  if (!notes.length) notes.push("資料完整、態度端正，是理想的宵夜團員。");
+
+  const no = "YX-" + String(Math.floor(Math.random()*900)+100);
+  const rows = [["團員編號",no],["大名",name],["聲部",part],["宵夜志願",fd.length?fd.join("、"):"跟子勝吃"],["八卦等級",g+" / 10"],["預計離席",leaveTxt[l].split(" ")[0]]];
+  $("stamp").textContent = stamp;
+  $("result").style.setProperty("--st", {"准":"#178244","候補":"#b36b00"}[stamp] || "var(--red)");
+  $("rTitle").textContent = title;
+  $("idcard").innerHTML = rows.map(r=>`<dt>${r[0]}</dt><dd>${esc(r[1])}</dd>`).join("");
+  $("verdict").innerHTML = notes.map(n=>`<li>${esc(n)}</li>`).join("");
+  summary = `【週五宵夜團審核結果：${stamp}】\n` + rows.map(r=>r[0]+"："+r[1]).join("\n") + "\n\n審查意見：\n" + notes.map(n=>"・"+n).join("\n");
+  $("copied").textContent = "";
+  $("result").hidden = false;
+  const st = $("stamp"); st.style.animation = "none"; st.offsetWidth; st.style.animation = "";
+  $("result").scrollIntoView({behavior:"smooth", block:"start"});
+});
+
+$("reset").addEventListener("click", () => { $("f").reset(); showG(); showL(); $("err").textContent=""; $("result").hidden = true; });
+$("back").addEventListener("click", () => $("f").scrollIntoView({behavior:"smooth"}));
+$("copy").addEventListener("click", async () => {
+  try { await navigator.clipboard.writeText(summary); $("copied").textContent = "已複製，快去群組炫耀"; }
+  catch { $("copied").textContent = "複製失敗，請手動截圖"; }
+});
+}
+</script>
+</body>
+</html>
